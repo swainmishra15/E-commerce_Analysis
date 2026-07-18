@@ -1,4 +1,4 @@
-##Fuzzy Factory E-commerce Analytics ##
+## Fuzzy Factory E-commerce Analytics ##
 ### Introduction ###
 Fuzzy Factory is a fictional toy company, running an online shop. The objective was to act as an eCommerce Database Analyst to help
 stakeholders (CEO, product manager, marketing manager...) understand business health and provide actionable recommendations.
